@@ -116,4 +116,15 @@ class OnlineSalesRegisterCollector:
             date_and_time.append(f"{time}: {func(now)}")
         return date_and_time
     
-
+ # Статический метод для возврата даты и время покупки 
+    @staticmethod
+    def get_date_and_time():
+        date_and_time = []
+        now = datetime.datetime.now()
+        date = [
+    ['часы', lambda x: x.hour],
+    ['минуты', lambda x: x.minute],
+    ['день', lambda x: x.day],
+    ['месяц', lambda x: x.month],
+    ['год', lambda x: x.year]
+]
